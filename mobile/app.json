@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Hospital Patients",
+    "slug": "hospital-patients",
+    "scheme": "hospitalpatients",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f2f7f3"
+      }
+    }
+  }
+}
+
